@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Coverage for ReasoningTagSplitter — the streaming state machine that
 // extracts <think>...</think> reasoning blocks emitted inline by local
 // reasoning models (DeepSeek-R1 distills, QwQ, Marco-o1).

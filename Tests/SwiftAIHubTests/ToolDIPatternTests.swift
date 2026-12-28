@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Proves that stored dependency properties on the tool struct (without any
 // @Parameter/@Guide annotation) survive @Tool macro dispatch: they act as
 // init-injected dependencies and remain accessible to `execute(_:)`.

@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // GenerationSchema encode: `required` must be emitted in sorted order so
 // the same schema produces identical JSON across process launches (client
 // and LLM prompt caching of tool definitions).

@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Typed error surface for HuggingFaceLanguageModel. Kept in a dedicated file
 // so the main provider file stays focused on request wiring.

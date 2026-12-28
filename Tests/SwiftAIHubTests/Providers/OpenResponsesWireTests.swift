@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // MockURLProtocol-backed wire-format regression tests for
 // OpenResponsesLanguageModel. The Open Responses `/v1/responses` payload
 // surfaces tool calls as top-level `function_call` items in the `output`

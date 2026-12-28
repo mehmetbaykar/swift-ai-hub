@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Streaming state machine that splits a model's raw text stream into
 // `thinking` (inside <think>...</think>) and `visible` (everything else).
 // Used by local-model providers (Ollama legacy mode, MLX, CoreML, Llama,

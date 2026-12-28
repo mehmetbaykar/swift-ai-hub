@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression tests for the `LanguageModelError` umbrella — ensures provider
 // error enums conform and can be caught uniformly.
 

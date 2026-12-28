@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // MockURLProtocol-backed wire-format regression tests for
 // OllamaLanguageModel. Ollama's non-streaming /api/chat endpoint returns a
 // single JSON object with `message` + `done`, which is what the provider's

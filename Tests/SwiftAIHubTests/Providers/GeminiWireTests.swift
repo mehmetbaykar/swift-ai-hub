@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // MockURLProtocol-backed wire-format regression tests for
 // GeminiLanguageModel. Gemini's generateContent response is a
 // `candidates[].content.parts[]` tree; a functionCall part triggers the

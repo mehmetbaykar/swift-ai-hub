@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Rate-limiting information parsed from HTTP response headers.
 //

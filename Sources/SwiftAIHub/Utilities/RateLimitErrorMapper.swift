@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Shared helper used by provider implementations to convert a 429 HTTP
 // error into a `LanguageModelSession.GenerationError.rateLimited` context

@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Behavioural tests for the @Tool macro: compile-time schema, runtime
 // Arguments decode, and call(arguments:) dispatch. Arguments live in a
 // user-written nested @Generable struct.

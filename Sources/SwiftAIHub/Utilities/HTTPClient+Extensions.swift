@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Ported from Apple/HuggingFace AnyLanguageModel (Apache-2.0).
 // See LICENSE for attribution.

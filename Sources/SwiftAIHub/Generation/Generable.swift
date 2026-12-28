@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Mehmet Baykar — swift-ai-hub (Apache-2.0)
+// Copyright (c) 2026 Mehmet Baykar — swift-ai-hub (MIT)
 //
 // Portions of this file are ported from Hugging Face's AnyLanguageModel
 // (Apache-2.0). See LICENSE for attribution.

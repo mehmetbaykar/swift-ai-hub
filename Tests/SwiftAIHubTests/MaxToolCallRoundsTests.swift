@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Verifies that providers honour `session.maxToolCallRounds` by threading
 // the limit through a mock `LanguageModel` whose tool-call loop mirrors the
 // real providers.

@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression tests for N2: @Generable on an enum with associated values must
 // synthesize a correct init(_:) / generatedContent / generationSchema trio.
 // Raw-value enums are already covered by GenerableCodableTests.

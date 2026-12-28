@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Dual-use tool type-level test. Proves a macro-authored Tool can live in
 // session.tools and be called directly.
 

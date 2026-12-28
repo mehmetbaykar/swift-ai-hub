@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // W6: GenerationGuideConstraint round-trip + Regex._literalPattern lift.
 
 import Foundation
