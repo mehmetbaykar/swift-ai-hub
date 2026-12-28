@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression: String tool outputs must become plain `.text` segments, not
 // `.structure` (String conforms to Generable / ConvertibleToGeneratedContent).
 

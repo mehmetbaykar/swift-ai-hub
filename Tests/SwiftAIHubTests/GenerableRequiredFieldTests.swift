@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // T1 regression: @Generable init(_ GeneratedContent) must throw on missing
 // required (non-optional) properties rather than silently substituting
 // placeholder defaults (empty string, 0, false, [], [:], nested Type("{}")).

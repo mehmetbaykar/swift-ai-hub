@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // GenerationSchema Codable: JSON Schema `oneOf` is accepted as `anyOf` so
 // remote (MCP) tool schemas using exactly-one unions don't degrade to
 // free-form objects.

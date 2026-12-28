@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Verifies the @Tool macro's nested Arguments struct routes non-primitive
 // fields through their Generable.generationSchema (e.g. a String-raw enum
 // or a nested @Generable struct).

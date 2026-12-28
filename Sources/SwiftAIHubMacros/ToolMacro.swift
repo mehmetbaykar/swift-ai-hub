@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Implementation of the @Tool macro. Two equivalent forms are accepted:
 //

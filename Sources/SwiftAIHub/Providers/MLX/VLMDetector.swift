@@ -1,4 +1,4 @@
-// Copyright (c) 2026 Mehmet Baykar — swift-ai-hub (Apache-2.0)
+// Copyright (c) 2026 Mehmet Baykar — swift-ai-hub (MIT)
 //
 // Portions of this file are ported from Christopher Karani's Conduit (MIT).
 // Original source: Sources/Conduit/Services/VLMDetector.swift.

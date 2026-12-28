@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Compiler plugin entry point where the macros (@Tool, @Parameter,
 // @Generable, @Guide) register.
 

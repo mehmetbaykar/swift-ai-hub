@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Verifies RetryPolicy + MissingToolPolicy + parallel tool-call dispatch.
 
 import Foundation

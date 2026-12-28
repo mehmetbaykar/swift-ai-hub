@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Behavioral tests for Usage + FinishReason types (Phase 1: types only).
 
 import Foundation

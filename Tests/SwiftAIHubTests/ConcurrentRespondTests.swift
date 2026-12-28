@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression coverage for C1: concurrent `respond()` calls on a shared
 // `LanguageModelSession` must serialize on `RespondGate` so the transcript is
 // never corrupted by interleaved reads/writes.

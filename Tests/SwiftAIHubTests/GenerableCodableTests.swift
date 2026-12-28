@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression tests for N1: @Generable must emit a Codable extension so
 // JSONEncoder / JSONDecoder round-trips work for @Generable types.
 

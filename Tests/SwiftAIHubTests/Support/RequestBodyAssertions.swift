@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Shared predicate for wire-format tests that need to match a user message
 // whose content is either a plain `"text"` string (OpenAI chat-completions
 // direct path) or an array of content blocks

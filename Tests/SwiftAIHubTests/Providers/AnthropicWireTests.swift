@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // MockURLProtocol-backed wire-format regression tests for
 // AnthropicLanguageModel. Covers the three scenarios that matter now that
 // Anthropic ships a tool-call loop: single-shot final answer, one tool_use

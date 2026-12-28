@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Runtime tests for tool title / behavior-hint annotations: macro emission,
 // protocol default, existential dispatch, and flat-form `title` coexistence.
 

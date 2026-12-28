@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Runtime tests for the @Tool `name:` argument: explicit override, nil
 // fallback to the derived snake_case name, coexistence with annotations,
 // and existential dispatch.

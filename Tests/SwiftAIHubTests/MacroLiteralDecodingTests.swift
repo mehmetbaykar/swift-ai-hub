@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression tests for compile-time string literal handling in the macros
 // (ported from Swarm's ToolMacro literal fixes and Conduit's GenerableMacro
 // escaping rework): escape sequences written in @Tool/@Generable/@Guide

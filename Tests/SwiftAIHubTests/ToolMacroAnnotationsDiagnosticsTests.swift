@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Diagnostic tests for @Tool title / behavior-hint / name arguments:
 // non-literal expressions and invalid names must produce actionable
 // compile-time errors.

@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // MockURLProtocol-backed wire-format regression tests for
 // MiniMaxLanguageModel. MiniMax exposes an OpenAI-compatible Chat
 // Completions endpoint, so the wrapper forwards to

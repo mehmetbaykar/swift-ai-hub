@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Shared umbrella protocol for provider-typed errors so consumer code can
 // write a single `catch as LanguageModelError` block that handles any LLM

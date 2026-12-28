@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Portions of this file are ported from Christopher Karani's Swarm (MIT).
 // See LICENSE for attribution.

@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Tests for `RateLimitInfo.from(headers:)` — header parsing across
 // OpenAI- and Anthropic-style rate-limit conventions, plus retry-after
 // handling (seconds and HTTP-date forms).

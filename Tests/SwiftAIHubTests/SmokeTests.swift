@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Smoke test proving the package scaffold builds and links.
 
 import Testing

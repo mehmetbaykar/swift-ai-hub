@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Diagnostic tests for @Parameter: misuse outside nested @Generable Arguments
 // struct inside a @Tool type must produce an actionable compile-time error.
 //

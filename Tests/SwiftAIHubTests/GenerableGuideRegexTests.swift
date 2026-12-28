@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression tests for N4: @Guide(Regex) must propagate the pattern literal
 // into GenerationSchema.StringNode.pattern. The third @Guide overload
 // previously compiled but produced `pattern: nil` — see Generable.swift:71.

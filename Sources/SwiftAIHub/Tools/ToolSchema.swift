@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 //
 // Compile-time tool schema used by the @Tool macro to describe the parameter
 // surface a language model sees. The wire-schema is carried as a

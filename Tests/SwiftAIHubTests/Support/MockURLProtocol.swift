@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Shared MockURLProtocol + scripted-response helper for provider wire tests.
 // Ported from the inline pattern used in swift-fast-mcp's OnlineSearch
 // integration tests. The helper lets a test script a finite sequence of

@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression tests for redactSensitiveHeaders() — ensures HTTP error bodies
 // cannot leak auth headers / bearer tokens through URLSessionError.
 

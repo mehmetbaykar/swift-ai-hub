@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression coverage for C2: when the caller of `streamResponse(to:)` cancels
 // the enclosing Task mid-stream, the session must still decrement its
 // responding count and release the `RespondGate`. Otherwise a cancelled stream

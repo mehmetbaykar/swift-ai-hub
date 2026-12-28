@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // MockURLProtocol-backed wire-format regression tests for
 // OpenAILanguageModel. Covers both `APIVariant` shapes: Chat Completions
 // returns a wrapped `choices[].message` tree (with optional `tool_calls`)

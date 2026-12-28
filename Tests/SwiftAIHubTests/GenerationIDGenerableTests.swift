@@ -1,4 +1,4 @@
-// swift-ai-hub — Apache-2.0
+// swift-ai-hub — MIT
 // Regression tests for N5: GenerationID must conform to Generable so that
 // `var id: GenerationID` inside a @Generable type renders as a string schema
 // and round-trips through init(_ content:) / generatedContent.
